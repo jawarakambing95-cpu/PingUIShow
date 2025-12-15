@@ -1,0 +1,2 @@
+# PingUIShow
+PingUIShowDetector
